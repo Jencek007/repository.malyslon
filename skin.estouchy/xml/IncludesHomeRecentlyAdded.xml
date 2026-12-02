@@ -533,6 +533,212 @@
 						</item>
 					</content>
 				</control>
+				<control type="label"> <!-- Widget Favourites-->
+					<posx>5</posx>
+					<posy>-55</posy>
+					<width>$PARAM[panel-width]</width>
+					<height>45</height>
+					<font>font24</font>
+					<textcolor>white</textcolor>
+					<align>left</align>
+					<aligny>center</aligny>
+					<label>$LOCALIZE[1036]</label>
+					<visible>Integer.IsGreater(Container(2500).NumItems,0)</visible>
+				</control>
+				<control type="list" id="2500">
+					<animation type="Hidden" reversible="false">
+						<effect type="zoom" start="100" end="50" center="auto" easing="in" tween="quadratic" time="400" />
+						<effect type="fade" start="100" end="0" time="400" />
+					</animation>
+					<posx>0</posx>
+					<posy>0</posy>
+					<width>$PARAM[panel-width]</width>
+					<height>220</height>
+					<orientation>horizontal</orientation>
+					<onleft>9000</onleft>
+					<onright>2500</onright>
+					<onup>9010</onup>
+					<ondown>2600</ondown>
+					<viewtype label="535">list</viewtype>
+					<pagecontrol>60</pagecontrol>
+					<scrolltime>200</scrolltime>
+					<itemlayout height="220" width="220">
+						<control type="image">
+							<posx>0</posx>
+							<posy>0</posy>
+							<width>220</width>
+							<height>220</height>
+							<texture>black.png</texture>
+							<bordertexture border="6">panel_shadow.png</bordertexture>
+							<bordersize>5</bordersize>
+							<colordiffuse>99000000</colordiffuse>
+						</control>
+						<control type="image">
+							<posx>25</posx>
+							<posy>15</posy>
+							<width>170</width>
+							<height>150</height>
+							<aspectratio>keep</aspectratio>
+							<texture background="true">$INFO[ListItem.Icon]</texture>
+						</control>
+						<control type="label">
+							<posx>10</posx>
+							<posy>175</posy>
+							<width>200</width>
+							<height>30</height>
+							<font>font16</font>
+							<textcolor>grey2</textcolor>
+							<selectedcolor>selected</selectedcolor>
+							<align>center</align>
+							<aligny>center</aligny>
+							<label>$INFO[ListItem.Label]</label>
+						</control>
+					</itemlayout>
+					<focusedlayout height="220" width="220">
+						<control type="image">
+							<posx>0</posx>
+							<posy>0</posy>
+							<width>220</width>
+							<height>220</height>
+							<texture>black.png</texture>
+							<bordertexture border="6">panel_shadow.png</bordertexture>
+							<bordersize>5</bordersize>
+							<colordiffuse>99000000</colordiffuse>
+						</control>
+						<control type="image">
+							<posx>25</posx>
+							<posy>15</posy>
+							<width>170</width>
+							<height>150</height>
+							<aspectratio>keep</aspectratio>
+							<texture background="true">$INFO[ListItem.Icon]</texture>
+						</control>
+						<control type="label">
+							<posx>10</posx>
+							<posy>175</posy>
+							<width>200</width>
+							<height>30</height>
+							<font>font16</font>
+							<textcolor>white</textcolor>
+							<selectedcolor>selected</selectedcolor>
+							<align>center</align>
+							<aligny>center</aligny>
+							<label>$INFO[ListItem.Label]</label>
+						</control>
+						<control type="image">
+							<posx>5</posx>
+							<posy>5</posy>
+							<width>210</width>
+							<height>210</height>
+							<texture border="5">thumb_focus.png</texture>
+							<visible>Control.HasFocus(2500)</visible>
+						</control>
+					</focusedlayout>
+					<content target="favourites">favourites://</content>
+				</control>
+				<control type="label">
+					<posx>5</posx>
+					<posy>245</posy>
+					<width>$PARAM[panel-width]</width>
+					<height>45</height>
+					<font>font24</font>
+					<textcolor>white</textcolor>
+					<align>left</align>
+					<aligny>center</aligny>
+					<label>$LOCALIZE[1037]</label>
+					<visible>Integer.IsGreater(Container(2600).NumItems,0)</visible>
+				</control>
+				<control type="list" id="2600">
+					<animation type="Hidden" reversible="false">
+						<effect type="zoom" start="100" end="50" center="auto" easing="in" tween="quadratic" time="400" />
+						<effect type="fade" start="100" end="0" time="400" />
+					</animation>
+					<posx>0</posx>
+					<posy>300</posy>
+					<width>$PARAM[panel-width]</width>
+					<height>220</height>
+					<orientation>horizontal</orientation>
+					<onleft>9000</onleft>
+					<onright>2600</onright>
+					<onup>2500</onup>
+					<ondown>2006</ondown>
+					<viewtype label="535">list</viewtype>
+					<pagecontrol>60</pagecontrol>
+					<scrolltime>200</scrolltime>
+					<itemlayout height="220" width="220">
+						<control type="image">
+							<posx>0</posx>
+							<posy>0</posy>
+							<width>220</width>
+							<height>220</height>
+							<texture>black.png</texture>
+							<bordertexture border="6">panel_shadow.png</bordertexture>
+							<bordersize>5</bordersize>
+							<colordiffuse>99000000</colordiffuse>
+						</control>
+						<control type="image">
+							<posx>25</posx>
+							<posy>15</posy>
+							<width>170</width>
+							<height>150</height>
+							<aspectratio>keep</aspectratio>
+							<texture background="true">$INFO[ListItem.Icon]</texture>
+						</control>
+						<control type="label">
+							<posx>10</posx>
+							<posy>175</posy>
+							<width>200</width>
+							<height>30</height>
+							<font>font16</font>
+							<textcolor>grey2</textcolor>
+							<selectedcolor>selected</selectedcolor>
+							<align>center</align>
+							<aligny>center</aligny>
+							<label>$INFO[ListItem.Label]</label>
+						</control>
+					</itemlayout>
+					<focusedlayout height="220" width="220">
+						<control type="image">
+							<posx>0</posx>
+							<posy>0</posy>
+							<width>220</width>
+							<height>220</height>
+							<texture>black.png</texture>
+							<bordertexture border="6">panel_shadow.png</bordertexture>
+							<bordersize>5</bordersize>
+							<colordiffuse>99000000</colordiffuse>
+						</control>
+						<control type="image">
+							<posx>25</posx>
+							<posy>15</posy>
+							<width>170</width>
+							<height>150</height>
+							<aspectratio>keep</aspectratio>
+							<texture background="true">$INFO[ListItem.Icon]</texture>
+						</control>
+						<control type="label">
+							<posx>10</posx>
+							<posy>175</posy>
+							<width>200</width>
+							<height>30</height>
+							<font>font16</font>
+							<textcolor>white</textcolor>
+							<selectedcolor>selected</selectedcolor>
+							<align>center</align>
+							<aligny>center</aligny>
+							<label>$INFO[ListItem.Label]</label>
+						</control>
+						<control type="image">
+							<posx>5</posx>
+							<posy>5</posy>
+							<width>210</width>
+							<height>210</height>
+							<texture border="5">thumb_focus.png</texture>
+							<visible>Control.HasFocus(2600)</visible>
+						</control>
+					</focusedlayout>
+					<content target="video">addons://sources/video/</content>
+				</control>
 			</control>
 		</control>
 	</include>

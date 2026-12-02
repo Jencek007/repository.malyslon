@@ -377,7 +377,7 @@ msgstr "Zobrazit procenta a cache"
 msgctxt "#31570"
 msgid "Displays the percentage of elapsed time and the buffer status near the seek bar. A hidden PlayerDebug feature."
 msgstr "Zobrazí procenta odehraného času a stav vyrovnávací paměti u posuvníku. Skrytá funkce PlayerDebug"
-
+    
 msgctxt "#31571"
 msgid "Resets all skin settings to their default state"
 msgstr "Obnoví veškerá nastavení skinu do výchozího stavu"

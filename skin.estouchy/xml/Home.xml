@@ -16,7 +16,7 @@
 			<posy>10</posy>
 			<include>Window_OpenClose_Animation</include>
 			<animation effect="slide" start="0,0" end="250,0" time="0" condition="String.IsEqual(Skin.AspectRatio,4:3)">Conditional</animation>
-			<visible>Library.HasContent(Movies) | Library.HasContent(TVShows) | Library.HasContent(Music) | Integer.IsGreater(Container(2400).NumItems,0)</visible>
+			<visible>Library.HasContent(Movies) | Library.HasContent(TVShows) | Library.HasContent(Music) | Integer.IsGreater(Container(2400).NumItems,0) | Integer.IsGreater(Container(2500).NumItems,0)</visible>
 			<control type="button">
 				<posx>0</posx>
 				<posy>120</posy>
@@ -131,6 +131,13 @@
 						<thumb></thumb>
 						<visible>Integer.IsGreater(Container(2400).NumItems,0)</visible>
 					</item>
+					<item id="5">
+						<label>1036</label>
+						<onclick>Control.Move(9010,1)</onclick>
+						<icon></icon>
+						<thumb></thumb>
+						<visible>Integer.IsGreater(Container(2500).NumItems,0)</visible>
+					</item>
 				</content>
 			</control>
 		</control>
@@ -210,13 +217,9 @@
 		<include>Header</include>
 		<include>CommonNowPlaying</include>
 		<include>Footer</include>
-		<include content="HomeRecentlyAddedInfo" condition="String.IsEqual(Skin.AspectRatio,16:9)">
+		<include content="HomeRecentlyAddedInfo">
 			<param name="group-posx">1120r</param>
 			<param name="panel-width">1120</param>
-		</include>
-		<include content="HomeRecentlyAddedInfo" condition="String.IsEqual(Skin.AspectRatio,4:3)">
-			<param name="group-posx">640r</param>
-			<param name="panel-width">630</param>
 		</include>
 	</controls>
 </window>

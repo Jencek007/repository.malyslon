@@ -1,4 +1,8 @@
-V4.1.0 (2026.11.00)
+V4.1.1 (2026.12.02)
+-Change size bottom menu
+-new Home screen with widgets favourites, video addons
+
+V4.1.0 (2026.11.27)
 -Add Extra to SkinSettings(DebugInfo....)
 -Change AddonInfo - News, version...
 

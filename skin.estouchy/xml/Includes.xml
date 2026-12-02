@@ -513,16 +513,16 @@
 		</focusedlayout>
 	</include>
 	<include name="MenuButtonCommonValues">
-		<height>80</height>
+		<height>110</height>
 		<width>350</width>
 		<textoffsetx>10</textoffsetx>
 		<textwidth>330</textwidth>
 		<textcolor>white</textcolor>
 		<align>left</align>
 		<aligny>center</aligny>
-		<font>font22</font>
-		<texturefocus>list_focus.png</texturefocus>
-		<texturenofocus></texturenofocus>
+		<font>font24</font>
+		<texturefocus colordiffuse="blue">white.png</texturefocus>
+		<texturenofocus>dialog_back.png</texturenofocus>
 		<pulseonselect>false</pulseonselect>
 	</include>
 	<include name="ButtonInfoDialogsCommonValues">
@@ -1067,21 +1067,14 @@
 			</control>
 			<control type="group">
 				<posx>360r</posx>
-				<posy>685r</posy>
-				<control type="image">
-					<description>Panel image</description>
+				<posy>895r</posy>
+				<control type="grouplist" id="9003">
 					<posx>0</posx>
-					<posy>$PARAM[panel-posy]</posy>
+					<posy>0</posy>
 					<width>350</width>
-					<height>$PARAM[panel-height]</height>
-					<texture>dialog_back.png</texture>
-				</control>
-					<control type="grouplist" id="9003">
-					<posx>0</posx>
-					<posy>$PARAM[panel-posy]</posy>
-					<width>350</width>
-					<height>640</height>
+					<height>770</height>
 					<orientation>vertical</orientation>
+					<align>bottom</align>
 					<onleft>9002</onleft>
 					<onright>9002</onright>
 					<onup>9003</onup>
@@ -1123,8 +1116,8 @@
 		<control type="togglebutton" id="4">
 			<description>Sort asc</description>
 			<include>MenuButtonCommonValues</include>
-			<alttexturefocus>list_focus.png</alttexturefocus>
-			<alttexturenofocus></alttexturenofocus>
+			<alttexturefocus colordiffuse="blue">white.png</alttexturefocus>
+			<alttexturenofocus>dialog_back.png</alttexturenofocus>
 			<label>31051</label>
 			<altlabel>31050</altlabel>
 			<usealttexture>Container.SortDirection(Ascending)</usealttexture>
@@ -1154,10 +1147,10 @@
 	</include>
 	<include name="EventLogMenu">
 		<control type="togglebutton" id="4">
-			<description>Sort asc</description>
+			<description>Sort dsc</description>
 			<include>MenuButtonCommonValues</include>
-			<alttexturefocus>list_focus.png</alttexturefocus>
-			<alttexturenofocus></alttexturenofocus>
+			<alttexturefocus colordiffuse="blue">white.png</alttexturefocus>
+			<alttexturenofocus>dialog_back.png</alttexturenofocus>
 			<label>31051</label>
 			<altlabel>31050</altlabel>
 			<usealttexture>Container.SortDirection(Ascending)</usealttexture>
@@ -1181,15 +1174,15 @@
 	</include>
 	<include name="GamesMenu">
 		<control type="button" id="3">
-			<description>Sort by button</description>
+			<description>Sort by name</description>
 			<include>MenuButtonCommonValues</include>
 			<label>103</label>
 		</control>
 		<control type="togglebutton" id="4">
 			<description>Sort asc</description>
 			<include>MenuButtonCommonValues</include>
-			<alttexturefocus>list_focus.png</alttexturefocus>
-			<alttexturenofocus></alttexturenofocus>
+			<alttexturefocus colordiffuse="blue">white.png</alttexturefocus>
+			<alttexturenofocus>dialog_back.png</alttexturenofocus>
 			<label>31051</label>
 			<altlabel>31050</altlabel>
 			<usealttexture>Container.SortDirection(Ascending)</usealttexture>
@@ -1204,8 +1197,8 @@
 		<control type="togglebutton" id="4">
 			<description>Sort asc</description>
 			<include>MenuButtonCommonValues</include>
-			<alttexturefocus>list_focus.png</alttexturefocus>
-			<alttexturenofocus></alttexturenofocus>
+			<alttexturefocus colordiffuse="blue">white.png</alttexturefocus>
+			<alttexturenofocus>dialog_back.png</alttexturenofocus>
 			<label>31051</label>
 			<altlabel>31050</altlabel>
 			<usealttexture>Container.SortDirection(Ascending)</usealttexture>
@@ -1218,8 +1211,8 @@
 		<control type="togglebutton" id="20">
 			<description>Update Library</description>
 			<include>MenuButtonCommonValues</include>
-			<alttexturefocus>list_focus.png</alttexturefocus>
-			<alttexturenofocus></alttexturenofocus>
+			<alttexturefocus colordiffuse="blue">white.png</alttexturefocus>
+			<alttexturenofocus>dialog_back.png</alttexturenofocus>
 			<label>653</label>
 			<altlabel>13353</altlabel>
 			<usealttexture>library.isscanningmusic</usealttexture>
@@ -1326,8 +1319,8 @@
 		<control type="togglebutton" id="4">
 			<description>Sort asc</description>
 			<include>MenuButtonCommonValues</include>
-			<alttexturefocus>list_focus.png</alttexturefocus>
-			<alttexturenofocus></alttexturenofocus>
+			<alttexturefocus colordiffuse="blue">white.png</alttexturefocus>
+			<alttexturenofocus>dialog_back.png</alttexturenofocus>
 			<label>31051</label>
 			<altlabel>31050</altlabel>
 			<usealttexture>Container.SortDirection(Ascending)</usealttexture>
@@ -1360,8 +1353,8 @@
 		<control type="togglebutton" id="4">
 			<description>Sort asc</description>
 			<include>MenuButtonCommonValues</include>
-			<alttexturefocus>list_focus.png</alttexturefocus>
-			<alttexturenofocus></alttexturenofocus>
+			<alttexturefocus colordiffuse="blue">white.png</alttexturefocus>
+			<alttexturenofocus>dialog_back.png</alttexturenofocus>
 			<label>31051</label>
 			<altlabel>31050</altlabel>
 			<usealttexture>Container.SortDirection(Ascending)</usealttexture>
@@ -1611,8 +1604,8 @@
 		<control type="togglebutton" id="4">
 			<description>Sort asc</description>
 			<include>MenuButtonCommonValues</include>
-			<alttexturefocus>list_focus.png</alttexturefocus>
-			<alttexturenofocus></alttexturenofocus>
+			<alttexturefocus colordiffuse="blue">white.png</alttexturefocus>
+			<alttexturenofocus>dialog_back.png</alttexturenofocus>
 			<label>31051</label>
 			<altlabel>31050</altlabel>
 			<usealttexture>Container.SortDirection(Ascending)</usealttexture>
@@ -2680,8 +2673,8 @@
 		<control type="togglebutton" id="4">
 			<description>Sort asc</description>
 			<include>MenuButtonCommonValues</include>
-			<alttexturefocus>list_focus.png</alttexturefocus>
-			<alttexturenofocus></alttexturenofocus>
+			<alttexturefocus colordiffuse="blue">white.png</alttexturefocus>
+			<alttexturenofocus>dialog_back.png</alttexturenofocus>
 			<label>31051</label>
 			<altlabel>31050</altlabel>
 			<usealttexture>Container.SortDirection(Ascending)</usealttexture>
@@ -2700,8 +2693,8 @@
 		<control type="togglebutton" id="20">
 			<description>Update Library</description>
 			<include>MenuButtonCommonValues</include>
-			<alttexturefocus>list_focus.png</alttexturefocus>
-			<alttexturenofocus></alttexturenofocus>
+			<alttexturefocus colordiffuse="blue">white.png</alttexturefocus>
+			<alttexturenofocus>dialog_back.png</alttexturenofocus>
 			<label>653</label>
 			<altlabel>13353</altlabel>
 			<usealttexture>library.isscanningvideo</usealttexture>
