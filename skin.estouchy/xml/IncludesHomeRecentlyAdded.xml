@@ -634,7 +634,7 @@
 							<visible>Control.HasFocus(2500)</visible>
 						</control>
 					</focusedlayout>
-					<content target="favourites">favourites://</content>
+					<content target="videos">favourites://</content>
 				</control>
 				<control type="label">
 					<posx>5</posx>
@@ -737,7 +737,7 @@
 							<visible>Control.HasFocus(2600)</visible>
 						</control>
 					</focusedlayout>
-					<content target="video">addons://sources/video/</content>
+					<content target="videos">addons://sources/video/</content>
 				</control>
 			</control>
 		</control>

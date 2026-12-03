@@ -1,3 +1,6 @@
+V4.1.2 (2026.12.03)
+-fix IncludeHomeRecent
+
 V4.1.1 (2026.12.02)
 -Change size bottom menu
 -new Home screen with widgets favourites, video addons
