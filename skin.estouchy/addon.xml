@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<addon id="skin.estouchy" version="4.1.2" name="Estouchy" provider-name="Team Kodi, Jencek007">
+<addon id="skin.estouchy" version="4.1.3" name="Estouchy" provider-name="Team Kodi, Jencek007">
 	<requires>
 		<import addon="xbmc.gui" version="5.17.0"/>
 	</requires>
@@ -129,11 +129,7 @@
 		<description lang="zh_CN">为触屏设备如平板电脑和智能手机而设计的皮肤</description>
 		<description lang="zh_TW">本佈景主題專為平板及手機等具有觸控螢幕的裝置而設計</description>
 		<news>
-		V4.1.1 (2026.12.02)
-		-Change size bottom menu
-		-new Home screen with widgets favourites, video addons	
-		
-		V4.1.0 (2026.11.27)
+		V4.1.3 (2026.11.27)
 		Add Extra to SkinSettings(DebugInfo....)
 		Change AddonInfo - News, version...
 

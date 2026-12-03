@@ -16,106 +16,12 @@ msgstr ""
 "Language: en_GB\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#. Label to show PVR info page
-#: /xml/DialogPlayerProcessInfo.xml
-msgctxt "#31017"
-msgid "PVR"
+msgctxt "Addon Summary"
+msgid "Skin for touchscreen devices"
 msgstr ""
 
-#. Label to show player info page
-#: /xml/DialogPlayerProcessInfo.xml
-msgctxt "#31018"
-msgid "Player"
-msgstr ""
-
-#. Label to show the audio bitrate
-#: /xml/DialogPlayerProcessInfo.xml
-msgctxt "#31606"
-msgid "Audio bitrate"
-msgstr ""
-
-#. Label to show the audio codec name
-#: /xml/DialogPlayerProcessInfo.xml
-msgctxt "#31604"
-msgid "Audio codec"
-msgstr ""
-
-#. Label to show the media (metadata) info page
-#: /xml/DialogPlayerProcessInfo.xml
-msgctxt "#31610"
-msgid "Media"
-msgstr ""
-
-#. Label to show the number of audio channels
-#: /xml/DialogPlayerProcessInfo.xml
-msgctxt "#31605"
-msgid "Audio channels"
-msgstr ""
-
-#. Label to show the screen resolution
-#: /xml/DialogPlayerProcessInfo.xml
-msgctxt "#31607"
-msgid "Screen resolution"
-msgstr ""
-
-#. Label to show the system CPU usage
-#: /xml/DialogPlayerProcessInfo.xml
-msgctxt "#31609"
-msgid "System CPU usage"
-msgstr ""
-
-#. Label to show the system info page
-#: /xml/DialogPlayerProcessInfo.xml
-msgctxt "#31611"
-msgid "System"
-msgstr "#empty strings from id 31612 to 31899"
-
-#. Label to show the system memory usage
-#: /xml/DialogPlayerProcessInfo.xml
-msgctxt "#31021"
-msgid "System memory usage"
-msgstr "#empty strings from id 31022 to 31023"
-
-#. Label to show the system rendering speed
-#: /xml/DialogPlayerProcessInfo.xml
-msgctxt "#31608"
-msgid "System rendering speed"
-msgstr ""
-
-#. Label to show the video aspect
-#: /xml/DialogPlayerProcessInfo.xml
-msgctxt "#31602"
-msgid "Video aspect"
-msgstr ""
-
-#. Label to show the video bitrate
-#: /xml/DialogPlayerProcessInfo.xml
-msgctxt "#31603"
-msgid "Video bitrate"
-msgstr ""
-
-#. Label to show the video codec name
-#: /xml/DialogPlayerProcessInfo.xml
-msgctxt "#31600"
-msgid "Video codec"
-msgstr ""
-
-#. Label to show the video pixel format
-#: /xml/DialogPlayerProcessInfo.xml
-msgctxt "#31020"
-msgid "Pixel format"
-msgstr ""
-
-#. Label to show the video resolution
-#: /xml/DialogPlayerProcessInfo.xml
-msgctxt "#31601"
-msgid "Video resolution"
-msgstr ""
-
-#. Label to show video decoder name
-#: /xml/DialogPlayerProcessInfo.xml
-msgctxt "#31019"
-msgid "Video decoder"
+msgctxt "Addon Description"
+msgid "Skin designed to be used on touchscreen devices like tablets and smartphones"
 msgstr ""
 
 msgctxt "#31001"
@@ -144,15 +50,21 @@ msgstr ""
 
 msgctxt "#31007"
 msgid "Context Menu"
-msgstr "#empty string with id 31008"
+msgstr ""
+
+#empty string with id 31008
 
 msgctxt "#31009"
 msgid "Working..."
-msgstr "#empty string with id 31010"
+msgstr ""
+
+#empty string with id 31010
 
 msgctxt "#31011"
 msgid "Recent"
-msgstr "#empty string with id 31012"
+msgstr ""
+
+#empty string with id 31012
 
 msgctxt "#31013"
 msgid "Movies"
@@ -170,13 +82,50 @@ msgctxt "#31016"
 msgid "Albums"
 msgstr ""
 
+#: /xml/DialogPlayerProcessInfo.xml
+#. Label to show PVR info page
+msgctxt "#31017"
+msgid "PVR"
+msgstr ""
+
+#: /xml/DialogPlayerProcessInfo.xml
+#. Label to show player info page
+msgctxt "#31018"
+msgid "Player"
+msgstr ""
+
+#: /xml/DialogPlayerProcessInfo.xml
+#. Label to show video decoder name
+msgctxt "#31019"
+msgid "Video decoder"
+msgstr ""
+
+#: /xml/DialogPlayerProcessInfo.xml
+#. Label to show the video pixel format
+msgctxt "#31020"
+msgid "Pixel format"
+msgstr ""
+
+#: /xml/DialogPlayerProcessInfo.xml
+#. Label to show the system memory usage
+msgctxt "#31021"
+msgid "System memory usage"
+msgstr ""
+
+#empty strings from id 31022 to 31023
+
 msgctxt "#31024"
 msgid "Page"
-msgstr "#empty strings from id 31025 to 31029#ViewType labels"
+msgstr ""
+
+#empty strings from id 31025 to 31029
+#ViewType labels
 
 msgctxt "#31030"
 msgid "Info List"
-msgstr "#empty strings from id 31031 to 31037"
+msgstr ""
+
+#empty strings from id 31031 to 31037
 
 msgctxt "#31038"
 msgid "Login"
@@ -216,7 +165,9 @@ msgstr ""
 
 msgctxt "#31047"
 msgid "Battery"
-msgstr "#empty strings 31048"
+msgstr ""
+
+#empty strings 31048
 
 msgctxt "#31049"
 msgid "End Time"
@@ -228,7 +179,10 @@ msgstr ""
 
 msgctxt "#31051"
 msgid "Sort: Descending"
-msgstr "#empty strings from id 31052 to 31054#Playlist Editor labels"
+msgstr ""
+
+#empty strings from id 31052 to 31054
+#Playlist Editor labels
 
 msgctxt "#31055"
 msgid "Open playlist"
@@ -252,7 +206,12 @@ msgstr ""
 
 msgctxt "#31110"
 msgid "ScreenShots"
-msgstr "#empty strings from id 31060 to 31199#Submenu labels"
+msgstr ""
+
+#empty strings from id 31060 to 31199
+
+
+#Submenu labels
 
 msgctxt "#31200"
 msgid "Back"
@@ -264,7 +223,10 @@ msgstr ""
 
 msgctxt "#31202"
 msgid "View"
-msgstr "#empty strings from id 31203 to 31299#Extra labels"
+msgstr ""
+
+#empty strings from id 31203 to 31299
+#Extra labels
 
 msgctxt "#31300"
 msgid "Current Temp"
@@ -272,23 +234,34 @@ msgstr ""
 
 msgctxt "#31301"
 msgid "Last Updated"
-msgstr "#empty string with id 31302"
+msgstr ""
+
+#empty string with id 31302
 
 msgctxt "#31303"
 msgid "Data provider"
-msgstr "#empty strings from id 31304 to 31308"
+msgstr ""
+
+#empty strings from id 31304 to 31308
 
 msgctxt "#31309"
 msgid "System Memory Used:"
-msgstr "#empty strings from id 31310 to 31319"
+msgstr ""
+
+#empty strings from id 31310 to 31319
 
 msgctxt "#31320"
 msgid "Last Logged In"
-msgstr "#empty string with id 31321"
+msgstr ""
+
+#empty string with id 31321
 
 msgctxt "#31322"
 msgid "Aired"
-msgstr "#empty strings from id 31323 to 31354#Video and Music OSD Labels"
+msgstr ""
+
+#empty strings from id 31323 to 31354
+#Video and Music OSD Labels
 
 msgctxt "#31355"
 msgid "Video Menu"
@@ -304,7 +277,10 @@ msgstr ""
 
 msgctxt "#31358"
 msgid "Teletext"
-msgstr "#empty strings from id 31359 to 31389#Skin Fontsets"
+msgstr ""
+
+#empty strings from id 31359 to 31389
+#Skin Fontsets
 
 msgctxt "#31390"
 msgid "Skin default"
@@ -312,11 +288,16 @@ msgstr ""
 
 msgctxt "#31391"
 msgid "Arial based"
-msgstr "#empty strings from id 31392 to 31399#Description Labels"
+msgstr ""
+
+#empty strings from id 31392 to 31399
+#Description Labels
 
 msgctxt "#31400"
 msgid "Change the skin · Set language and region · Change file listing options · Set up a screensaver"
-msgstr "#empty strings from id 31401 to 31404"
+msgstr ""
+
+#empty strings from id 31401 to 31404
 
 msgctxt "#31405"
 msgid "Configure & manage media sharing services · Configure & manage the weather service"
@@ -348,11 +329,16 @@ msgstr ""
 
 msgctxt "#31412"
 msgid "Display system information · Hardware statistics · Check storage availability · View network configuration"
-msgstr "#empty strings from id 31413 to 31420"
+msgstr ""
+
+#empty strings from id 31413 to 31420
 
 msgctxt "#31421"
 msgid "Select your Kodi user Profile[CR]to login and continue"
-msgstr "#empty strings from id 31422 to 31547#Skin Setting Options"
+msgstr ""
+
+#empty strings from id 31422 to 31547
+#Skin Setting Options
 
 msgctxt "#31548"
 msgid "Home menu"
@@ -448,7 +434,83 @@ msgstr ""
 
 msgctxt "#31571"
 msgid "Resets all skin settings to their default state"
-msgstr "#empty strings from id 31572 to 31599"
+msgstr ""
+
+#empty strings from id 31572 to 31599
+
+#: /xml/DialogPlayerProcessInfo.xml
+#. Label to show the video codec name
+msgctxt "#31600"
+msgid "Video codec"
+msgstr ""
+
+#: /xml/DialogPlayerProcessInfo.xml
+#. Label to show the video resolution
+msgctxt "#31601"
+msgid "Video resolution"
+msgstr ""
+
+#: /xml/DialogPlayerProcessInfo.xml
+#. Label to show the video aspect
+msgctxt "#31602"
+msgid "Video aspect"
+msgstr ""
+
+#: /xml/DialogPlayerProcessInfo.xml
+#. Label to show the video bitrate
+msgctxt "#31603"
+msgid "Video bitrate"
+msgstr ""
+
+#: /xml/DialogPlayerProcessInfo.xml
+#. Label to show the audio codec name
+msgctxt "#31604"
+msgid "Audio codec"
+msgstr ""
+
+#: /xml/DialogPlayerProcessInfo.xml
+#. Label to show the number of audio channels
+msgctxt "#31605"
+msgid "Audio channels"
+msgstr ""
+
+#: /xml/DialogPlayerProcessInfo.xml
+#. Label to show the audio bitrate
+msgctxt "#31606"
+msgid "Audio bitrate"
+msgstr ""
+
+#: /xml/DialogPlayerProcessInfo.xml
+#. Label to show the screen resolution
+msgctxt "#31607"
+msgid "Screen resolution"
+msgstr ""
+
+#: /xml/DialogPlayerProcessInfo.xml
+#. Label to show the system rendering speed
+msgctxt "#31608"
+msgid "System rendering speed"
+msgstr ""
+
+#: /xml/DialogPlayerProcessInfo.xml
+#. Label to show the system CPU usage
+msgctxt "#31609"
+msgid "System CPU usage"
+msgstr ""
+
+#: /xml/DialogPlayerProcessInfo.xml
+#. Label to show the media (metadata) info page
+msgctxt "#31610"
+msgid "Media"
+msgstr ""
+
+#: /xml/DialogPlayerProcessInfo.xml
+#. Label to show the system info page
+msgctxt "#31611"
+msgid "System"
+msgstr ""
+
+#empty strings from id 31612 to 31899
 
 msgctxt "#31900"
 msgid "First Run"
@@ -468,12 +530,4 @@ msgstr ""
 
 msgctxt "#31904"
 msgid "Now Playing Title..."
-msgstr ""
-
-msgctxt "Addon Description"
-msgid "Skin designed to be used on touchscreen devices like tablets and smartphones"
-msgstr ""
-
-msgctxt "Addon Summary"
-msgid "Skin for touchscreen devices"
 msgstr ""
