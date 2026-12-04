@@ -4,10 +4,10 @@
 	<controls>
 		<control type="button">
 			<description>Hidden button to close the window when its focused</description>
-			<posx>0</posx>
+			<posx>130</posx>
 			<posy>0</posy>
 			<width>ScreenWidth</width>
-			<height>960</height>
+			<height>830</height>
 			<texturenofocus></texturenofocus>
 			<texturefocus></texturefocus>
 			<onclick>Back</onclick>
@@ -60,6 +60,17 @@
 				<texturesliderbar></texturesliderbar>
 				<textureslidernib></textureslidernib>
 				<textureslidernibfocus></textureslidernibfocus>
+			</control>
+			<control type="button">
+				<description>CloseVolume</description>
+				<posx>256</posx>
+				<posy>70</posy>
+				<width>40</width>
+				<height>40</height>
+				<hitrect x="-15" y="-15" w="70" h="70" />
+				<texturenofocus colordiffuse="8049ADEE">osd_volume.png</texturenofocus>
+				<texturefocus colordiffuse="FF49ADEE">osd_volume.png</texturefocus>
+				<onclick>Dialog.Close(1112)</onclick>
 			</control>
 		</control>
 	</controls>
