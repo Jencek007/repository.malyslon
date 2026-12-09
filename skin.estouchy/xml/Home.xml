@@ -131,9 +131,27 @@
 						<thumb></thumb>
 						<visible>Integer.IsGreater(Container(2400).NumItems,0)</visible>
 					</item>
+					<item id="5">
+						<label>1036</label>
+						<onclick>Control.Move(9010,1)</onclick>
+						<icon></icon>
+						<thumb></thumb>
+						<visible>Integer.IsGreater(Container(2501).NumItems,0)</visible>
+					</item>
 				</content>
 			</control>
 		</control>
+		<control type="list" id="2501">
+			<description>InvisibleBackroundUpdateForId5</description>
+			<posx>-10</posx>
+			<posy>-10</posy>
+			<width>1</width>
+			<height>1</height>
+			<itemlayout height="1" width="1" />
+			<focusedlayout height="1" width="1" />
+			<content>favourites://</content>
+		</control>
+
 		<control type="group">
 			<animation effect="slide" start="0,0" end="-1040,0" time="400" tween="quadratic" easing="in">WindowClose</animation>
 			<animation effect="slide" end="0,0" start="-1040,0" time="400" tween="quadratic" easing="out">WindowOpen</animation>

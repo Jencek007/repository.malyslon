@@ -809,7 +809,7 @@
 					</item>
 					<item>
 						<label></label>
-						<onclick>ActivateWindow(Programs,Addons,return)</onclick>
+						<onclick>ActivateWindow(AddonBrowser)</onclick>
 						<icon>icon_menu_addons.png</icon>
 						<visible>!Skin.HasSetting(HideHomeButtonPrograms)</visible>
 					</item>
@@ -965,7 +965,7 @@
 		</item>
 		<item>
 			<label>24001</label>
-			<onclick>ActivateWindow(Programs,Addons,return)</onclick>
+			<onclick>ActivateWindow(AddonBrowser)</onclick>
 			<icon>icon_menu_addons.png</icon>
 			<thumb></thumb>
 			<visible>!Skin.HasSetting(HideHomeButtonPrograms)</visible>

@@ -18,7 +18,7 @@
             </assets>
         </extension>
     </addon>
-    <addon id="skin.estouchy" version="4.1.4" name="Estouchy" provider-name="Team Kodi, Jencek007">
+    <addon id="skin.estouchy" version="4.1.5" name="Estouchy" provider-name="Team Kodi, Jencek007">
         <requires>
             <import addon="xbmc.gui" version="5.17.0" />
         </requires>
@@ -148,6 +148,11 @@
             <description lang="zh_CN">为触屏设备如平板电脑和智能手机而设计的皮肤</description>
             <description lang="zh_TW">本佈景主題專為平板及手機等具有觸控螢幕的裝置而設計</description>
             <news>
+			
+		V4.1.5 (2026.12.09)
+		Add favourites widget to Home
+		Change Onclick ADD-ONS to AddonBrowser
+
 		V4.1.4 (2026.12.04)
 		Fix Volume Button - VideoOSD, Home
 
