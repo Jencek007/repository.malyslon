@@ -1,3 +1,6 @@
+V4.1.6 (2026.12.10)
+-update all translate
+
 V4.1.5 (2026.12.09)
 -Add favourites widget to Home
 -Change Onclick ADD-ONS to AddonBrowser
