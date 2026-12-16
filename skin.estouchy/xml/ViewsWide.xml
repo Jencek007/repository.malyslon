@@ -76,7 +76,7 @@
 					<selectedcolor>selected</selectedcolor>
 					<align>right</align>
 					<aligny>center</aligny>
-					<label>$INFO[ListItem.Label2]</label>
+					<label>$INFO[ListItem.Rating,[COLOR white]★ ,[/COLOR]   •   ]$INFO[ListItem.Label2]</label>
 					<textcolor>blue</textcolor>
 					<animation effect="slide" start="0,0" end="60,0" time="0" condition="Container.Content(TVShows) | container.Content(Seasons)">Conditional</animation>
 				</control>
@@ -182,7 +182,7 @@
 					<selectedcolor>selected</selectedcolor>
 					<align>right</align>
 					<aligny>center</aligny>
-					<label>$INFO[ListItem.Label2]</label>
+					<label>$INFO[ListItem.Rating,[COLOR white]★ ,[/COLOR]   •   ]$INFO[ListItem.Label2]</label>
 					<textcolor>blue</textcolor>
 					<animation effect="slide" start="0,0" end="60,0" time="0" condition="Container.Content(TVShows) | container.Content(Seasons)">Conditional</animation>
 				</control>
@@ -295,7 +295,7 @@
 					<selectedcolor>selected</selectedcolor>
 					<align>right</align>
 					<aligny>center</aligny>
-					<label>$INFO[ListItem.Label2]</label>
+					<label>$INFO[ListItem.Rating,[COLOR white]★ ,[/COLOR]   •   ]$INFO[ListItem.Label2]</label>
 					<textcolor>blue</textcolor>
 				</control>
 				<control type="image">
@@ -405,7 +405,7 @@
 					<selectedcolor>selected</selectedcolor>
 					<align>right</align>
 					<aligny>center</aligny>
-					<label>$INFO[ListItem.Label2]</label>
+					<label>$INFO[ListItem.Rating,[COLOR white]★ ,[/COLOR]   •   ]$INFO[ListItem.Label2]</label>
 					<textcolor>blue</textcolor>
 				</control>
 				<control type="image">
@@ -509,7 +509,7 @@
 					<align>right</align>
 					<aligny>center</aligny>
 					<textcolor>blue</textcolor>
-					<label>$INFO[ListItem.Label2]</label>
+					<label>$INFO[ListItem.Rating,[COLOR white]★ ,[/COLOR]   •   ]$INFO[ListItem.Label2]</label>
 				</control>
 				<control type="image">
 					<description>Rating value</description>
@@ -639,7 +639,7 @@
 					<align>right</align>
 					<aligny>center</aligny>
 					<textcolor>blue</textcolor>
-					<label>$INFO[ListItem.Label2]</label>
+					<label>$INFO[ListItem.Rating,[COLOR white]★ ,[/COLOR]   •   ]$INFO[ListItem.Label2]</label>
 				</control>
 				<control type="image">
 					<description>Rating value</description>

@@ -5,8 +5,11 @@
 	<color name="grey2">FF777777</color>
 	<color name="grey3">FF2C2C2C</color>
 	<color name="black">FF000000</color>
+	<color name="black1">80000000</color>
+	<color name="red">fffb0000</color>
+	<color name="yellow">ffedfe00</color>
 	<color name="blue">FF12B2E7</color>
 	<color name="blue1">8012B2E7</color>
-	<color name="blue2">FF12B2E7</color>
+	<color name="blue2">5012b2e7</color>
 	<color name="selected">FF11E7B1</color>
 </colors>

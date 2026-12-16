@@ -230,6 +230,29 @@
 					<texture>$INFO[ListItem.Overlay]</texture>
 					<visible>!ListItem.IsResumable</visible>
 				</control>
+				<control type="group">
+					<visible>!String.IsEmpty(ListItem.Rating) + !String.IsEqual(ListItem.Label,..)</visible>
+					<posx>75</posx>
+					<posy>7</posy>
+					<control type="image">
+						<posx>0</posx>
+						<posy>0</posy>
+						<width>70</width>
+						<height>28</height>
+						<texture colordiffuse="black1">white.png</texture>
+					</control>
+					<control type="label">
+						<posx>0</posx>
+						<posy>0</posy>
+						<width>70</width>
+						<height>28</height>
+						<font>font20_narrow</font>
+						<textcolor>yellow</textcolor>
+						<align>center</align>
+						<aligny>center</aligny>
+						<label>$INFO[ListItem.Rating,★ ]</label>
+					</control>
+				</control>
 			</itemlayout>
 			<focusedlayout condition="Container.Content(Movies) | Container.Content(Seasons) | Container.Content(TVShows)" height="375" width="218">
 				<control type="image">
@@ -298,6 +321,29 @@
 					<height>30</height>
 					<texture>$INFO[ListItem.Overlay]</texture>
 					<visible>!ListItem.IsResumable</visible>
+				</control>
+				<control type="group">
+					<visible>!String.IsEmpty(ListItem.Rating) + !String.IsEqual(ListItem.Label,..)</visible>
+					<posx>75</posx>
+					<posy>7</posy>
+					<control type="image">
+						<posx>0</posx>
+						<posy>0</posy>
+						<width>70</width>
+						<height>28</height>
+						<texture colordiffuse="black1">white.png</texture>
+					</control>
+					<control type="label">
+						<posx>0</posx>
+						<posy>0</posy>
+						<width>70</width>
+						<height>28</height>
+						<font>font20_narrow</font>
+						<textcolor>yellow</textcolor>
+						<align>center</align>
+						<aligny>center</aligny>
+						<label>$INFO[ListItem.Rating,★ ]</label>
+					</control>
 				</control>
 			</focusedlayout>
 			<itemlayout condition="Container.Content(Episodes) | Container.Content(MusicVideos) | Container.Content(Videos)" height="250" width="$PARAM[layout-width]">

@@ -73,7 +73,7 @@
 					<selectedcolor>selected</selectedcolor>
 					<align>right</align>
 					<aligny>center</aligny>
-					<label>$INFO[ListItem.Label2]</label>
+					<label>$INFO[ListItem.Rating,[COLOR white]★ ,[/COLOR]   •   ]$INFO[ListItem.Label2]</label>
 					<animation effect="slide" start="0" end ="100,0" time="0" condition="![Container.Content(Movies) | Container.Content(Episodes) | Container.Content(MusicVideos) | Container.Content(Videos)]">Conditional</animation>
 					<animation effect="slide" start="0" end ="-40,0" time="0" condition="Container.Content(TVShows)">Conditional</animation>
 					<visible>!Window.IsVisible(AddonBrowser)</visible>
@@ -215,7 +215,7 @@
 					<selectedcolor>selected</selectedcolor>
 					<align>right</align>
 					<aligny>center</aligny>
-					<label>$INFO[ListItem.Label2]</label>
+					<label>$INFO[ListItem.Rating,[COLOR white]★ ,[/COLOR]   •   ]$INFO[ListItem.Label2]</label>
 					<animation effect="slide" start="0" end ="100,0" time="0" condition="![Container.Content(Movies) | Container.Content(Episodes) | Container.Content(MusicVideos) | Container.Content(Videos)]">Conditional</animation>
 					<animation effect="slide" start="0" end ="-40,0" time="0" condition="Container.Content(TVShows)">Conditional</animation>
 					<visible>!Window.IsVisible(AddonBrowser)</visible>
